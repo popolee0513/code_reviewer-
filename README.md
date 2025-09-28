@@ -54,19 +54,16 @@ docker run -p 8000:8000 -e OPENAI_API_KEY="你的OpenAI API金鑰" code-reviewer
 
 ### POST /analyze-project/
 
-**說明：**\
+**說明：**  
 接收上傳的專案 ZIP 和功能需求文字，回傳功能分析與執行計劃建議。
 
-**請求格式：**\
+**請求格式：**  
 multipart/form-data 表單包含：
 
-  --------------------------------------------------------------------------------------------
-  欄位名稱       類型        說明                     範例
-  -------------- ----------- ------------------------ ----------------------------------------
-  zip_file       file        專案 ZIP 檔              nestjs-channel-messenger-demo-main.zip
-
-  project_need   string      你想查找的功能描述文字   Create a multi-channel forum api...
-                 (text)                               
+| 欄位名稱     | 類型           | 說明                   | 範例                                   |
+|--------------|----------------|------------------------|----------------------------------------|
+| zip_file     | file           | 專案 ZIP 檔            | nestjs-channel-messenger-demo-main.zip |
+| project_need | string (text)  | 你想查找的功能描述文字 | Create a multi-channel forum api...    |
   --------------------------------------------------------------------------------------------
 
 **回應格式：**
